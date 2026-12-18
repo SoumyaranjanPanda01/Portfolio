@@ -5,7 +5,7 @@
 Your originals stay wherever you like them — `img/`, `img/explore/`, `img/friends/`,
 `img/just me/`, `img/sports/`, `img/work/`. The page does **not** read those.
 
-The page reads only **`img/site/`**, which holds 65 web-ready copies: correctly rotated,
+The page reads only **`img/site/`**, which holds 67 web-ready copies: correctly rotated,
 capped at 2200px on the long edge, progressive JPEG, quality 88. Total 20.6 MB across the
 whole page, all lazy-loaded.
 
@@ -28,7 +28,7 @@ If the source is large, resize it to about 2200px wide first.
 | `rooftop-home`, `teenage` | Ch 05, Grade 9 |
 | `room-night` | Ch 06, Grade 10 |
 | `focus-work` | Ch 07, lockdown |
-| `chess-tournament`, `chess-live`, `chess-art` | Ch 08, FIDE chess |
+| `fide-rapid.png`, `chess-tournament`, `chess-live` | Ch 08, FIDE chess (1406 rapid postscript) |
 | `wtdiyt.png`, `blazer` | Ch 09, the book and the fail |
 | `desk-work`, `home-build`, `scooter` | Ch 10, the in-between year |
 | `iitm-gate`, `iitm-hoodie`, `iitm-art` | Ch 11, IIT Madras |
@@ -40,9 +40,11 @@ If the source is large, resize it to about 2200px wide first.
 | `iith`, `football-team`, `interiit` | Ch 15, the athlete |
 | `office-night` | Ch 16, the ledger |
 | `sea-alone` | Ch 17, the disciplinary year |
-| `aws-team`, `aws-stage`, `mirror-selfie` | Ch 18, now |
+| `aws-team`, `aws-stage`, `mirror-selfie` | Ch 18, 2026 |
+| (no photo, case-file panel) | Ch 19, second disciplinary action |
+| `first-paper.png` | Ch 20, now: researcher |
 | `night-garden`, `beanbag`, `kurta`, `aws-wall`, `aws-duo`, `desk-work`, `sunrise-field` | Outtakes |
-| `art-blazer`, `art-hoodie`, `art-kurta`, `iitm-art` | Closing, illustrated portraits |
+| `art-blazer`, `art-hoodie`, `art-kurta`, `iitm-art`, `chess-art` | Closing, illustrated portraits |
 
 Fourteen of them also run in the film strip on the cover.
 

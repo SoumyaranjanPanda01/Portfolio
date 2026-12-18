@@ -1552,3 +1552,7 @@ body.journey .navbar {
   background: rgba(250, 247, 241, 0.86);
   border-color: rgba(26, 22, 19, 0.1);
 }
+
+/* screenshots: anchor to the part that matters instead of centre-cropping */
+.frame .shot img.pin-top  { object-position: center top; }
+.frame .shot img.pin-left { object-position: left top; }
